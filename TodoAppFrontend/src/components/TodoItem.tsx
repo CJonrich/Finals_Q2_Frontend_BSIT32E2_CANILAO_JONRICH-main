@@ -7,6 +7,7 @@ type Props = {
   todo: Todo;
 };
 
+
 export default function TodoItem({ todo }: Props) {
   const { todos, deleteTodo, toggleTodo } = useTodos();
   const [isEditing, setIsEditing] = useState(false);
