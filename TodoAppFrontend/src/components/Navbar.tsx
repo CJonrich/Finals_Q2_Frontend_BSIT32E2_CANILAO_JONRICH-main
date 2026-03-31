@@ -4,6 +4,7 @@ import { useTheme } from "../context/ThemeContext";
 export default function Navbar() {
   const { theme, setTheme } = useTheme();
 
+  
   return (
     <nav className="topbar">
       <div className="app-container topbar-inner">
