@@ -8,6 +8,7 @@ type Props = {
   onClose: () => void;
 };
 
+
 export default function EditTodoModal({ todo, onClose }: Props) {
   const [title, setTitle] = useState(todo.title);
   const [isMining, setIsMining] = useState(false);
